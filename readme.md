@@ -106,22 +106,21 @@ This project uses **Poetry** for dependency management to ensure a consistent en
 
 1. **Clone the repository**
    git clone <https://github.com/vydibot/challenge2-5->
-   cd <challenge2-5->
+   cd challenge2-5-
 
-2. **Install dependencies**
+2. **Create and activate a virtual environment (recommended)**
+   ```bash
+   cd ./challenge2-5-
+   python -m venv .venv
+   source .venv/bin/activate
+   python -m pip install --upgrade pip
+   pip install poetry
    poetry install
+   ```
 
-3. **Activate the environment**
-   poetry shell
-
-4. **Run the notebook**
-
-   * Open `SSLModel.ipynb` in:
-
-     * VS Code
-     * JupyterLab
-     * Jupyter Notebook
-
+3. **Run the notebook**
+   * Open `SSLModel.ipynb` in VS Code / JupyterLab / Jupyter Notebook
+   
 ---
 
 ## Results Summary
